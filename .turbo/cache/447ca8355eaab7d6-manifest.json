@@ -1,0 +1,29 @@
+{
+  "files": {
+    "packages/ai-providers/dist/index.js": {
+      "size": 134,
+      "mtime_nanos": 1784559530299767500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/ai-providers/.turbo/turbo-build.log": {
+      "size": 133,
+      "mtime_nanos": 1784559530408764900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/ai-providers/dist": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "packages/ai-providers/dist/index.d.ts": {
+      "size": 195,
+      "mtime_nanos": 1784559530311768600,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "packages/ai-providers/.turbo/turbo-build.log",
+    "packages/ai-providers/dist",
+    "packages/ai-providers/dist/index.d.ts",
+    "packages/ai-providers/dist/index.js"
+  ]
+}

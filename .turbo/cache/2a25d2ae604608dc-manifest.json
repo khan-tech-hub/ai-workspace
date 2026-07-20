@@ -1,0 +1,11 @@
+{
+  "files": {
+    "packages/ai-providers/.turbo/turbo-typecheck.log": {
+      "size": 146,
+      "mtime_nanos": 1784559468891596400,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": ["packages/ai-providers/.turbo/turbo-typecheck.log"]
+}

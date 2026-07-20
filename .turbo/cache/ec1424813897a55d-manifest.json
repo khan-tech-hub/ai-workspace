@@ -1,0 +1,29 @@
+{
+  "files": {
+    "packages/agent-core/dist": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "packages/agent-core/dist/index.d.ts": {
+      "size": 359,
+      "mtime_nanos": 1784559531060708600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/agent-core/.turbo/turbo-build.log": {
+      "size": 129,
+      "mtime_nanos": 1784559531159204800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/agent-core/dist/index.js": {
+      "size": 221,
+      "mtime_nanos": 1784559531031709800,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "packages/agent-core/.turbo/turbo-build.log",
+    "packages/agent-core/dist",
+    "packages/agent-core/dist/index.d.ts",
+    "packages/agent-core/dist/index.js"
+  ]
+}

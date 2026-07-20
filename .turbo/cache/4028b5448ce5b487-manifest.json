@@ -1,0 +1,29 @@
+{
+  "files": {
+    "packages/shared/.turbo/turbo-build.log": {
+      "size": 121,
+      "mtime_nanos": 1784558611413341600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/shared/dist": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "packages/shared/dist/index.d.ts": {
+      "size": 156,
+      "mtime_nanos": 1784558611305350100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/shared/dist/index.js": {
+      "size": 102,
+      "mtime_nanos": 1784558611292338800,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "packages/shared/.turbo/turbo-build.log",
+    "packages/shared/dist",
+    "packages/shared/dist/index.d.ts",
+    "packages/shared/dist/index.js"
+  ]
+}

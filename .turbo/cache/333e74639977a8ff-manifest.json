@@ -1,0 +1,29 @@
+{
+  "files": {
+    "packages/rag/.turbo/turbo-build.log": {
+      "size": 115,
+      "mtime_nanos": 1784559530374779500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/rag/dist": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "packages/rag/dist/index.js": {
+      "size": 181,
+      "mtime_nanos": 1784559530264763300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "packages/rag/dist/index.d.ts": {
+      "size": 436,
+      "mtime_nanos": 1784559530290762300,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "packages/rag/.turbo/turbo-build.log",
+    "packages/rag/dist",
+    "packages/rag/dist/index.d.ts",
+    "packages/rag/dist/index.js"
+  ]
+}

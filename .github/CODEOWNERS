@@ -1,0 +1,9 @@
+# Repository ownership
+# Update these owners as the team structure evolves.
+
+* @ai-workspace/maintainers
+
+/apps/web/ @ai-workspace/frontend
+/apps/api/ @ai-workspace/backend
+/apps/ai-service/ @ai-workspace/ai-platform
+/docs/ @ai-workspace/platform
